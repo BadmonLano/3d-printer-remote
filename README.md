@@ -9,9 +9,9 @@
 > dashboard, tokens, alerts, Moonraker) is tested against fake printers only. `selftest hardware` walks the rest.
 > See [docs/LIMITS.md](docs/LIMITS.md).
 
-A bridge between your AI agent and **Creality Print 7.2** plus **Creality OS printers** (CR-10 SE first; K1 family by
+A bridge between your agent and **Creality Print 7.2** plus **Creality OS printers** (CR-10 SE first; K1 family by
 protocol), and since 2.0 a small **farm control plane**: many printers, one shared queue, opt-in autonomy, a service
-with a dashboard and REST API. Your AI agent (Grok Bot, Cursor, a custom agent...) runs one Python CLI and reads its
+with a dashboard and REST API. Your agent (Grok Bot, Cursor, a custom agent...) runs one Python CLI and reads its
 JSON. With no farm config it behaves exactly like 1.x: one printer, the owner's yes plus preflight for every action.
 
 - **Slicer:** detect Creality Print; list, show, clone and edit presets (only copies, or user presets backed up

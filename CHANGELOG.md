@@ -107,7 +107,7 @@
 - Real CR-10 SE findings: file list comes as `retGcodeFileInfo` (string format, now parsed); query replies drop the
   status keys the printer pushes with every message.
 - Personal data removed from the public tree. The owner-specific agent copy (`jordan/`) is gitignored; `skills/` holds
-  a generic skill. "AI agent" wording; Linux setup examples.
+  a generic skill. "agent" wording; Linux setup examples.
 - Tests close their sockets; 47 offline tests.
 
 ## 1.0.0
